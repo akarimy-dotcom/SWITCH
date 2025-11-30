@@ -1,0 +1,1 @@
+# SWITCH Python package
